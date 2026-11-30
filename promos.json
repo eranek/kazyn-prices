@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "city": "almaty",
  "stores": {
   "magnum": {
    "source": "magnum.kz/catalog",
-   "total": 318,
+   "total": 310,
    "match": {
     "milk": [
      {
@@ -137,28 +137,6 @@
       "qty": 1000,
       "unit": "g",
       "perKg": true
-     },
-     {
-      "name": "ЯБЛОКИ АССОРТИ В ПАКЕТЕ 1,5 КГ",
-      "old": 749,
-      "price": 549,
-      "discount": 27,
-      "from": "2026-11-27",
-      "until": "2026-11-29",
-      "qty": 1500,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "ЯБЛОКИ СВЕЖИЕ В ПАКЕТЕ 1,5 КГ",
-      "old": 749,
-      "price": 549,
-      "discount": 27,
-      "from": "2026-11-27",
-      "until": "2026-11-29",
-      "qty": 1500,
-      "unit": "g",
-      "perKg": false
      }
     ],
     "kefir": [
