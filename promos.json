@@ -1,30 +1,43 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "city": "almaty",
  "stores": {
   "magnum": {
    "source": "magnum.kz/catalog",
-   "total": 310,
+   "total": 314,
    "match": {
-    "milk": [
+    "tuna": [
      {
-      "name": "МОЛОКО «ШАДРИНСКОЕ» КОНЦЕНТРИРОВАННОЕ 500 Г",
-      "old": 1309,
-      "price": 919,
-      "discount": 30,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
-      "qty": 500,
+      "name": "ТУНЕЦ «СЕЛЕСТЕ» НАТУРАЛЬНЫЙ ДЛЯ САЛАТОВ 185 Г",
+      "old": 1069,
+      "price": 629,
+      "discount": 41,
+      "from": "2026-12-03",
+      "until": "2026-12-09",
+      "qty": 185,
       "unit": "g",
       "perKg": false
      },
      {
-      "name": "МОЛОКО «ADAL» ПРОДУКТЫ НАШИХ ФЕРМ 3,2% 925 МЛ",
-      "old": 895,
-      "price": 589,
-      "discount": 34,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
+      "name": "«СЕЛЕСТЕ» САЛАТТАРҒА АРНАЛҒАН ТАБИҒИ ТУНЕЦ БАЛЫҒЫ 185 Г",
+      "old": 1069,
+      "price": 629,
+      "discount": 41,
+      "from": "2026-12-03",
+      "until": "2026-12-09",
+      "qty": 185,
+      "unit": "g",
+      "perKg": false
+     }
+    ],
+    "milk": [
+     {
+      "name": "МОЛОКО «ADAL» ПРОДУКТЫ НАШИХ ФЕРМ 2,5% 925 МЛ",
+      "old": 635,
+      "price": 459,
+      "discount": 28,
+      "from": "2026-12-03",
+      "until": "2026-12-09",
       "qty": 925,
       "unit": "g",
       "perKg": false
@@ -41,39 +54,54 @@
       "perKg": false
      }
     ],
-    "pasta": [
+    "chicken": [
      {
-      "name": "МАКАРОНЫ «BARILLA» MASTER EDITION В АССОРТИМЕНТЕ 450 Г",
-      "old": 975,
-      "price": 559,
-      "discount": 43,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
-      "qty": 450,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "МАКАРОНЫ «MAKFA» В АССОРТИМЕНТЕ 400 Г",
-      "old": 565,
-      "price": 479,
-      "discount": 15,
-      "from": "2026-11-26",
+      "name": "ФИЛЕ ЦЫПЛЕНКА БРОЙЛЕРА «КУС ВКУС» КГ",
+      "old": 3175,
+      "price": 2399,
+      "discount": 24,
+      "from": "2026-12-03",
       "until": "2026-12-09",
-      "qty": 400,
+      "qty": 1000,
       "unit": "g",
-      "perKg": false
+      "perKg": true
+     }
+    ],
+    "tomato": [
+     {
+      "name": "ТОМАТЫ КАЗАХСТАН КГ",
+      "old": 799,
+      "price": 599,
+      "discount": 25,
+      "from": "2026-12-03",
+      "until": "2026-12-09",
+      "qty": 1000,
+      "unit": "g",
+      "perKg": true
+     }
+    ],
+    "apple": [
+     {
+      "name": "ЯБЛОКО «ЙОНА ПРИНЦ » КАЗАХСТАН КГ",
+      "old": 699,
+      "price": 499,
+      "discount": 29,
+      "from": "2026-12-03",
+      "until": "2026-12-09",
+      "qty": 1000,
+      "unit": "g",
+      "perKg": true
      }
     ],
     "cheese": [
      {
-      "name": "СЫР «PRESIDENT» СЛИВОЧНЫЙ 200 Г",
-      "old": 1389,
-      "price": 999,
-      "discount": 28,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
-      "qty": 200,
+      "name": "СЫР «КОМО» КАНТРИ 50% 350 Г",
+      "old": 2839,
+      "price": 2499,
+      "discount": 12,
+      "from": "2026-12-03",
+      "until": "2026-12-09",
+      "qty": 350,
       "unit": "g",
       "perKg": false
      },
@@ -89,76 +117,50 @@
       "perKg": true
      }
     ],
-    "gyogurt": [
+    "smetana": [
      {
-      "name": "ЙОГУРТ «DANONE» ГРЕЧЕСКИЙ В АССОРТИМЕНТЕ 4,4-5% 120 Г",
-      "old": 455,
-      "price": 339,
-      "discount": 25,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
-      "qty": 120,
-      "unit": "g",
-      "perKg": false
-     }
-    ],
-    "chicken": [
-     {
-      "name": "КЛАБ СЭНДВИЧ С КУРИНЫМ ФИЛЕ 200 Г",
-      "old": 890,
-      "price": 599,
-      "discount": 33,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
-      "qty": 200,
+      "name": "СМЕТАНА «FOODMASTER» 20% 400 Г",
+      "old": 1029,
+      "price": 819,
+      "discount": 20,
+      "from": "2026-12-03",
+      "until": "2026-12-09",
+      "qty": 400,
       "unit": "g",
       "perKg": false
      },
      {
-      "name": "ФИЛЕ ЦЫПЛЕНКА БРОЙЛЕРА «АЛЕЛЬ» КГ",
-      "old": 2820,
-      "price": 2199,
-      "discount": 22,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
-      "qty": 1000,
-      "unit": "g",
-      "perKg": true
-     }
-    ],
-    "apple": [
-     {
-      "name": "ЯБЛОКО «АМЕРИКАНКА» КАЗАХСТАН КГ",
-      "old": 699,
-      "price": 499,
-      "discount": 29,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
-      "qty": 1000,
-      "unit": "g",
-      "perKg": true
-     }
-    ],
-    "kefir": [
-     {
-      "name": "КЕФИР «МОЛОЧНЫЙ МИР» 2,5% 925 МЛ",
-      "old": 625,
-      "price": 429,
-      "discount": 31,
-      "from": "2026-11-26",
-      "until": "2026-12-02",
-      "qty": 925,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "КЕФИР «УМУТ И К» 2,5% 1 Л",
-      "old": 735,
-      "price": 695,
-      "discount": 5,
+      "name": "СМЕТАНА «УМУТ И КО» 20% 700ГР",
+      "old": 1185,
+      "price": 1119,
+      "discount": 6,
       "from": "2026-11-26",
       "until": "2026-12-09",
-      "qty": 1000,
+      "qty": 700,
+      "unit": "g",
+      "perKg": false
+     },
+     {
+      "name": "СМЕТАНА «ПРОСТОКВАШИНО» 15% 300ГР",
+      "old": 995,
+      "price": 869,
+      "discount": 13,
+      "from": "2026-11-26",
+      "until": "2026-12-09",
+      "qty": 300,
+      "unit": "g",
+      "perKg": false
+     }
+    ],
+    "tvorog": [
+     {
+      "name": "ТВОРОГ «АДАЛ ПРОДУКТЫ НАШИХ ФЕРМ» ТРАДИЦИОННЫЙ 0,6% 200 Г",
+      "old": 515,
+      "price": 359,
+      "discount": 30,
+      "from": "2026-12-03",
+      "until": "2026-12-09",
+      "qty": 200,
       "unit": "g",
       "perKg": false
      }
@@ -250,26 +252,15 @@
       "perKg": false
      }
     ],
-    "smetana": [
+    "pasta": [
      {
-      "name": "СМЕТАНА «УМУТ И КО» 20% 700ГР",
-      "old": 1185,
-      "price": 1119,
-      "discount": 6,
+      "name": "МАКАРОНЫ «MAKFA» В АССОРТИМЕНТЕ 400 Г",
+      "old": 565,
+      "price": 479,
+      "discount": 15,
       "from": "2026-11-26",
       "until": "2026-12-09",
-      "qty": 700,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "СМЕТАНА «ПРОСТОКВАШИНО» 15% 300ГР",
-      "old": 995,
-      "price": 869,
-      "discount": 13,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 300,
+      "qty": 400,
       "unit": "g",
       "perKg": false
      }
@@ -294,6 +285,19 @@
       "from": "2026-11-26",
       "until": "2026-12-09",
       "qty": 198,
+      "unit": "g",
+      "perKg": false
+     }
+    ],
+    "kefir": [
+     {
+      "name": "КЕФИР «УМУТ И К» 2,5% 1 Л",
+      "old": 735,
+      "price": 695,
+      "discount": 5,
+      "from": "2026-11-26",
+      "until": "2026-12-09",
+      "qty": 1000,
       "unit": "g",
       "perKg": false
      }
