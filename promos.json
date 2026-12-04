@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "city": "almaty",
  "stores": {
   "magnum": {
    "source": "magnum.kz/catalog",
-   "total": 314,
+   "total": 322,
    "match": {
     "tuna": [
      {
@@ -91,14 +91,36 @@
       "qty": 1000,
       "unit": "g",
       "perKg": true
+     },
+     {
+      "name": "ЯБЛОКИ АССОРТИ В ПАКЕТЕ 1,5 КГ",
+      "old": 749,
+      "price": 549,
+      "discount": 27,
+      "from": "2026-12-04",
+      "until": "2026-12-06",
+      "qty": 1500,
+      "unit": "g",
+      "perKg": false
+     },
+     {
+      "name": "ЯБЛОКИ СВЕЖИЕ В ПАКЕТЕ 1,5 КГ",
+      "old": 749,
+      "price": 549,
+      "discount": 27,
+      "from": "2026-12-04",
+      "until": "2026-12-06",
+      "qty": 1500,
+      "unit": "g",
+      "perKg": false
      }
     ],
     "cheese": [
      {
       "name": "СЫР «КОМО» КАНТРИ 50% 350 Г",
       "old": 2839,
-      "price": 2499,
-      "discount": 12,
+      "price": 2159,
+      "discount": 24,
       "from": "2026-12-03",
       "until": "2026-12-09",
       "qty": 350,
