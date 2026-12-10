@@ -1,80 +1,163 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "city": "almaty",
  "stores": {
   "magnum": {
    "source": "magnum.kz/catalog",
-   "total": 364,
+   "total": 384,
    "match": {
     "tuna": [
      {
-      "name": "ТУНЕЦ «СЕЛЕСТЕ» НАТУРАЛЬНЫЙ ДЛЯ САЛАТОВ 185 Г",
-      "old": 1069,
-      "price": 629,
-      "discount": 41,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
-      "qty": 185,
+      "name": "ТУНЕЦ «СЕЛЕСТЕ» НАТУРАЛЬНЫЙ ФИЛЕ 140 Г",
+      "old": 1529,
+      "price": 949,
+      "discount": 38,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 140,
       "unit": "g",
       "perKg": false
      },
      {
-      "name": "«СЕЛЕСТЕ» САЛАТТАРҒА АРНАЛҒАН ТАБИҒИ ТУНЕЦ БАЛЫҒЫ 185 Г",
-      "old": 1069,
-      "price": 629,
-      "discount": 41,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
-      "qty": 185,
+      "name": "«СЕЛЕСТЕ» ТАБИҒИ ТУНЕЦ СҮБЕСІ 140 Г",
+      "old": 1529,
+      "price": 949,
+      "discount": 38,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 140,
+      "unit": "g",
+      "perKg": false
+     }
+    ],
+    "pasta": [
+     {
+      "name": "МАКАРОНЫ «BARILLA» В АССОРТИМЕНТЕ 450 Г",
+      "old": 939,
+      "price": 599,
+      "discount": 36,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 450,
+      "unit": "g",
+      "perKg": false
+     },
+     {
+      "name": "МАКАРОНЫ «СУЛТАН» В АССОРТИМЕНТЕ 400 Г",
+      "old": 519,
+      "price": 345,
+      "discount": 34,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
+      "qty": 400,
+      "unit": "g",
+      "perKg": false
+     },
+     {
+      "name": "МАКАРОНЫ «BARILLA» SPAGHETTI 450ГР",
+      "old": 915,
+      "price": 779,
+      "discount": 15,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
+      "qty": 450,
+      "unit": "g",
+      "perKg": false
+     }
+    ],
+    "noodles": [
+     {
+      "name": "ЛАПША «YONG RAMEN» В АССОРТИМЕНТЕ 110-130 Г",
+      "old": 669,
+      "price": 399,
+      "discount": 40,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 130,
+      "unit": "g",
+      "perKg": false
+     },
+     {
+      "name": "ЛАПША «JIN RAMEN» MILD 120ГР",
+      "old": 775,
+      "price": 685,
+      "discount": 12,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
+      "qty": 120,
       "unit": "g",
       "perKg": false
      }
     ],
     "milk": [
      {
-      "name": "МОЛОКО «ADAL» ПРОДУКТЫ НАШИХ ФЕРМ 2,5% 925 МЛ",
-      "old": 635,
-      "price": 459,
-      "discount": 28,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
-      "qty": 925,
+      "name": "МОЛОКО «FOODMASTER» LACTEL 2,5% 1 Л",
+      "old": 825,
+      "price": 605,
+      "discount": 27,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 1000,
       "unit": "g",
       "perKg": false
      },
      {
       "name": "МОЛОКО «УМУТ И КО» КОРОВЬЕ 3,2% 1 Л",
-      "old": 745,
-      "price": 699,
-      "discount": 6,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
+      "old": 729,
+      "price": 689,
+      "discount": 5,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
       "qty": 1000,
       "unit": "g",
       "perKg": false
      }
     ],
-    "chicken": [
+    "drum": [
      {
-      "name": "ФИЛЕ ЦЫПЛЕНКА БРОЙЛЕРА «КУС ВКУС» КГ",
-      "old": 3175,
-      "price": 2399,
-      "discount": 24,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
+      "name": "ГОЛЕНЬ ЦЫПЛЕНКА БРОЙЛЕРА «КУС ВКУС» КГ",
+      "old": 2719,
+      "price": 1799,
+      "discount": 34,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
       "qty": 1000,
       "unit": "g",
       "perKg": true
      }
     ],
-    "tomato": [
+    "chicken": [
      {
-      "name": "ТОМАТЫ КАЗАХСТАН КГ",
-      "old": 799,
-      "price": 599,
-      "discount": 25,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
+      "name": "ФИЛЕ ЦЫПЛЕНКА БРОЙЛЕРА «АЛЕЛЬ» КГ",
+      "old": 2820,
+      "price": 2099,
+      "discount": 26,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 1000,
+      "unit": "g",
+      "perKg": true
+     }
+    ],
+    "banana": [
+     {
+      "name": "БАНАН КГ",
+      "old": 999,
+      "price": 799,
+      "discount": 20,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 1000,
+      "unit": "g",
+      "perKg": true
+     },
+     {
+      "name": "БАНАН КГ",
+      "old": 999,
+      "price": 799,
+      "discount": 20,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
       "qty": 1000,
       "unit": "g",
       "perKg": true
@@ -82,12 +165,12 @@
     ],
     "apple": [
      {
-      "name": "ЯБЛОКО «ЙОНА ПРИНЦ » КАЗАХСТАН КГ",
+      "name": "ЯБЛОКО «ФУДЖИ» КАЗАХСТАН КГ",
       "old": 699,
       "price": 499,
       "discount": 29,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
+      "from": "2026-12-10",
+      "until": "2026-12-16",
       "qty": 1000,
       "unit": "g",
       "perKg": true
@@ -95,235 +178,122 @@
     ],
     "cheese": [
      {
-      "name": "СЫР «КОМО» КАНТРИ 50% 350 Г",
-      "old": 2839,
-      "price": 2159,
-      "discount": 24,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
-      "qty": 350,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "СЫР «ЛАМБЕР» ПОЛУКРУГ 50% КГ",
-      "old": 11549,
-      "price": 7999,
-      "discount": 31,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 1000,
-      "unit": "g",
-      "perKg": true
-     }
-    ],
-    "smetana": [
-     {
-      "name": "СМЕТАНА «FOODMASTER» 20% 400 Г",
-      "old": 1029,
-      "price": 819,
-      "discount": 20,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
+      "name": "СЫР «NATURA» HAVARTI СЛИВОЧНЫЙ 45% 400 Г",
+      "old": 3069,
+      "price": 1829,
+      "discount": 40,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
       "qty": 400,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "СМЕТАНА «УМУТ И КО» 20% 700ГР",
-      "old": 1185,
-      "price": 1119,
-      "discount": 6,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 700,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "СМЕТАНА «ПРОСТОКВАШИНО» 15% 300ГР",
-      "old": 995,
-      "price": 869,
-      "discount": 13,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 300,
-      "unit": "g",
-      "perKg": false
-     }
-    ],
-    "tvorog": [
-     {
-      "name": "ТВОРОГ «АДАЛ ПРОДУКТЫ НАШИХ ФЕРМ» ТРАДИЦИОННЫЙ 0,6% 200 Г",
-      "old": 515,
-      "price": 359,
-      "discount": 30,
-      "from": "2026-12-03",
-      "until": "2026-12-09",
-      "qty": 200,
-      "unit": "g",
-      "perKg": false
-     }
-    ],
-    "cucumber": [
-     {
-      "name": "ОГУРЦЫ «LORADO» КОРНИШОНЫ 3-6 СМ 720 МЛ",
-      "old": 2139,
-      "price": 1719,
-      "discount": 20,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 720,
-      "unit": "g",
-      "perKg": false
-     }
-    ],
-    "noodles": [
-     {
-      "name": "ЛАПША «JIN RAMEN» MILD 120ГР",
-      "old": 785,
-      "price": 689,
-      "discount": 12,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 120,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "ЛАПША «КЭММИ» ЯИЧНАЯ 230ГР",
-      "old": 485,
-      "price": 435,
-      "discount": 10,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 230,
-      "unit": "g",
-      "perKg": false
-     },
-     {
-      "name": "ЛАПША «КЭММИ» БЕСБАРМАЧНАЯ ЯИЧНАЯ 250 Г",
-      "old": 499,
-      "price": 419,
-      "discount": 16,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 250,
-      "unit": "g",
-      "perKg": false
-     }
-    ],
-    "butter": [
-     {
-      "name": "МАСЛО СЛИВОЧНОЕ «ПРОДУКТЫ НАШИХ ФЕРМ» 72,5% 180Г",
-      "old": 1279,
-      "price": 999,
-      "discount": 22,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 180,
-      "unit": "g",
-      "perKg": false
-     }
-    ],
-    "salmon": [
-     {
-      "name": "КОРМ «PURINA ONE» СУХОЙ Д/СТЕРИЛИЗ КОШЕК И КАСТРИРОВАН КОТОВ ЛОСОСЬ С ПШЕНИЦЕЙ 1,5КГ",
-      "old": 5695,
-      "price": 4719,
-      "discount": 17,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 1500,
       "unit": "g",
       "perKg": false
      }
     ],
     "egg": [
      {
+      "name": "ЯЙЦО «QARQUS» ОТБОРНОЕ 30 ШТ",
+      "old": 2769,
+      "price": 1999,
+      "discount": 28,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 30,
+      "unit": "pc",
+      "perKg": false
+     },
+     {
       "name": "ЯЙЦО «ЛУГОВОЕ ПОЛЕ» ВЫСШАЯ КАТЕГОРИЯ 30ШТ",
       "old": 2999,
-      "price": 2759,
-      "discount": 8,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
+      "price": 2739,
+      "discount": 9,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
       "qty": 30,
       "unit": "pc",
       "perKg": false
      }
     ],
-    "pasta": [
+    "kefir": [
      {
-      "name": "МАКАРОНЫ «MAKFA» В АССОРТИМЕНТЕ 400 Г",
-      "old": 565,
-      "price": 479,
-      "discount": 15,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 400,
-      "unit": "g",
-      "perKg": false
-     }
-    ],
-    "tpaste": [
-     {
-      "name": "ПАСТА ТОМАТНАЯ «ЦИН-КАЗ» 370ГР",
-      "old": 919,
-      "price": 865,
-      "discount": 6,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 370,
+      "name": "КЕФИР «FOODMASTER» 2,5% 1 Л",
+      "old": 689,
+      "price": 539,
+      "discount": 22,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 1000,
       "unit": "g",
       "perKg": false
      },
      {
-      "name": "ПАСТА ТОМАТНАЯ «ЦИН-КАЗ» 198 Г",
-      "old": 477,
-      "price": 445,
-      "discount": 7,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 198,
+      "name": "КЕФИР «ADAL» ПРОДУКТЫ НАШИХ ФЕРМ 2,5% 925 МЛ",
+      "old": 725,
+      "price": 555,
+      "discount": 23,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
+      "qty": 925,
       "unit": "g",
       "perKg": false
      }
     ],
-    "kefir": [
+    "tvorog5": [
      {
-      "name": "КЕФИР «УМУТ И К» 2,5% 1 Л",
-      "old": 735,
-      "price": 695,
-      "discount": 5,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 1000,
+      "name": "ТВОРОГ «ПРОДУКТЫ НАШИХ ФЕРМ» 5% 200 Г",
+      "old": 535,
+      "price": 359,
+      "discount": 33,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 200,
       "unit": "g",
       "perKg": false
      }
     ],
-    "beans": [
+    "butter": [
      {
-      "name": "ФАСОЛЬ «GLOBUS» КРАСНАЯ 400 Г",
-      "old": 985,
-      "price": 839,
-      "discount": 15,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
+      "name": "МАСЛО СЛИВОЧНОЕ «ПРОДУКТЫ НАШИХ ФЕРМ» 82,5% 180 Г",
+      "old": 1399,
+      "price": 949,
+      "discount": 32,
+      "from": "2026-12-10",
+      "until": "2026-12-16",
+      "qty": 180,
+      "unit": "g",
+      "perKg": false
+     },
+     {
+      "name": "МАСЛО «ПРЕЗИДЕНТ» СЛИВОЧНОЕ 82% 400ГР",
+      "old": 4539,
+      "price": 3955,
+      "discount": 13,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
       "qty": 400,
       "unit": "g",
       "perKg": false
      }
     ],
-    "flour": [
+    "smetana": [
      {
-      "name": "МУКА «ДОБРАЯ» ПШЕНИЧНАЯ ВЫСШИЙ СОРТ 1,9 КГ",
-      "old": 719,
-      "price": 595,
-      "discount": 17,
-      "from": "2026-11-26",
-      "until": "2026-12-09",
-      "qty": 1900,
+      "name": "СМЕТАНА «УМУТ И КО» 20% 230 Г",
+      "old": 459,
+      "price": 429,
+      "discount": 7,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
+      "qty": 230,
+      "unit": "g",
+      "perKg": false
+     },
+     {
+      "name": "СМЕТАНА «УМУТ И КО» 20% 700ГР",
+      "old": 1175,
+      "price": 1105,
+      "discount": 6,
+      "from": "2026-12-10",
+      "until": "2026-12-23",
+      "qty": 700,
       "unit": "g",
       "perKg": false
      }
