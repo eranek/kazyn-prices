@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "city": "almaty",
  "stores": {
   "magnum": {
    "source": "magnum.kz/catalog",
-   "total": 384,
+   "total": 382,
    "match": {
     "tuna": [
      {
