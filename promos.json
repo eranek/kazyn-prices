@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "city": "almaty",
  "stores": {
   "magnum": {
    "source": "magnum.kz/catalog",
-   "total": 354,
+   "total": 360,
    "match": {
     "flour": [
      {
@@ -23,8 +23,8 @@
      {
       "name": "СЫР «ЛАМБЕР»  50% КГ",
       "old": 9909,
-      "price": 6999,
-      "discount": 29,
+      "price": 6799,
+      "discount": 31,
       "from": "2026-12-17",
       "until": "2026-12-23",
       "qty": 1000,
@@ -171,6 +171,17 @@
       "discount": 25,
       "from": "2026-12-17",
       "until": "2026-12-23",
+      "qty": 1000,
+      "unit": "g",
+      "perKg": true
+     },
+     {
+      "name": "ЯБЛОКО «ГОЛДЕН» КАЗАХСТАН КГ",
+      "old": 799,
+      "price": 599,
+      "discount": 25,
+      "from": "2026-12-18",
+      "until": "2026-12-20",
       "qty": 1000,
       "unit": "g",
       "perKg": true
