@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "city": "almaty",
  "stores": {
   "magnum": {
    "source": "magnum.kz/catalog",
-   "total": 360,
+   "total": 352,
    "match": {
     "flour": [
      {
@@ -171,17 +171,6 @@
       "discount": 25,
       "from": "2026-12-17",
       "until": "2026-12-23",
-      "qty": 1000,
-      "unit": "g",
-      "perKg": true
-     },
-     {
-      "name": "ЯБЛОКО «ГОЛДЕН» КАЗАХСТАН КГ",
-      "old": 799,
-      "price": 599,
-      "discount": 25,
-      "from": "2026-12-18",
-      "until": "2026-12-20",
       "qty": 1000,
       "unit": "g",
       "perKg": true
