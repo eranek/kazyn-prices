@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "city": "almaty",
  "stores": {
   "magnum": {
    "source": "magnum.kz/catalog",
-   "total": 384,
+   "total": 382,
    "match": {
     "milk": [
      {
@@ -132,17 +132,6 @@
       "old": 2820,
       "price": 2195,
       "discount": 22,
-      "from": "2026-12-24",
-      "until": "2027-01-06",
-      "qty": 1000,
-      "unit": "g",
-      "perKg": true
-     },
-     {
-      "name": "ФИЛЕ ЦЫПЛЕНКА БРОЙЛЕРА КГ",
-      "old": 3175,
-      "price": 2195,
-      "discount": 31,
       "from": "2026-12-24",
       "until": "2027-01-06",
       "qty": 1000,
